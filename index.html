@@ -92,5 +92,9 @@ function runUnpaired(){
     document.getElementById('unpairedout').innerHTML=html+'</table>';
   }catch(e){fail('unpairedout',e);}
 }
+
+// work the defaults out as soon as the page opens
+runConfig();
+runUnpaired();
 </script>
 </html>
